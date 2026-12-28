@@ -124,7 +124,7 @@ This repository is partially based on [VP](https://github.com/hjbahng/visual_pro
 
 ## License
 
-This code is released under the MIT License (see LICENSE file for details).
+Original LMEraser contributions are licensed under [MITNC-1.1](LICENSE). Third-party code and weights retain their original terms, including the MIT license for Microsoft’s Swin Transformer.
 
 ## Citation
 
